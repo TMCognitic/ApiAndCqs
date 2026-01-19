@@ -1,0 +1,6 @@
+﻿CREATE TABLE [dbo].[Categorie]
+(
+	[Id] INT NOT NULL IDENTITY,
+	[Nom] NVARCHAR(75) NOT NULL,
+    CONSTRAINT [PK_Categorie] PRIMARY KEY ([Id]),
+)

@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/00 Database/">
+    <Project Path="ApiAndCqs.Database/ApiAndCqs.Database.sqlproj" Id="529f4e72-3d04-4afc-b3a7-493697a280c7">
+      <Build />
+      <Deploy />
+    </Project>
+  </Folder>
+  <Project Path="ApiAndCqs.Domain/ApiAndCqs.Domain.csproj" />
+  <Project Path="ApiAndCqs/ApiAndCqs.csproj" Id="86d975ea-b640-4f04-b9d0-74c967eac128" />
+  <Project Path="Tools.Cqs/Tools.Cqs.csproj" />
+</Solution>
